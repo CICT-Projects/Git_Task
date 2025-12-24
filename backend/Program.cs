@@ -1,9 +1,9 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/git-init", () =>
+app.MapGet("/git- push", () =>
 {
-    return "git init - initializes a repository";
+    return "git push - uploads commits";
 });
 
 app.Run();
